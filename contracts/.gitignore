@@ -1,0 +1,19 @@
+# Compiler files
+cache/
+out/
+broadcast/
+
+# Environment variables
+.env
+
+# Dependencies
+lib/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
